@@ -1,4 +1,6 @@
-# Michael AI
+# Mini Me AI
+
+Built by [Angel Cruz](https://angelcruzgtur.com) · [Project page](https://angelcruzgtur.com/project/mini-me-ai/)
 
 Local voice AI that activates when you say **hey michael**.
 
@@ -81,3 +83,9 @@ The AI only activates when it hears:
 ```
 hey michael
 ```
+
+## Author
+
+Made by **Angel Cruz**, computer science student at San José State University and software team member on Spartan Racing (SJSU Formula SAE).
+
+[Portfolio](https://angelcruzgtur.com) · [LinkedIn](https://www.linkedin.com/in/angel-cruz-gtur/) · [GitHub](https://github.com/AngelCruzGtur)
